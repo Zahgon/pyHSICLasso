@@ -88,4 +88,4 @@ def compute_kernel(x, kernel, B = 0, M = 1, discarded = 0):
 
 def parallel_compute_kernel(x, kernel, feature_idx, B, M, n, discarded):
 
-    return (feature_idx, compute_kernel(x, kernel, B, M, discarded))
+    pass
